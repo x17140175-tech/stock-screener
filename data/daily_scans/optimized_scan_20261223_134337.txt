@@ -1,0 +1,76 @@
+================================================================================
+OPTIMIZED FULL MARKET SCAN - ALL US STOCKS
+Scan Date: 2026-12-23
+Generated: 2026-12-23 13:43:37
+================================================================================
+
+SCANNING STATISTICS
+--------------------------------------------------------------------------------
+Total Universe: 3,721 stocks
+Analyzed: 2,004 stocks
+Processing Time: 62.0 minutes
+Actual TPS: 1.00
+🔴 Error Rate: 5.46%
+Buy Signals: 0
+🔴 Sell Signals: 1
+
+
+============================================================
+BENCHMARK SUMMARY
+============================================================
+
+🟡 SPY Trend Classification:
+  Phase: 1 - Base Building
+  Trend: Consolidating
+  Current Price: $nan
+  🔴 50 SMA: $nan (slope: -0.1324)
+  🟢 200 SMA: $nan (slope: 0.0263)
+  🟡 Confidence: 70%
+
+Market Breadth (n=2004):
+  🟡 Phase 1 (Base Building): 2003 stocks (100.0%)
+  🟢 Phase 2 (Uptrend): 0 stocks (0.0%)
+  🟡 Phase 3 (Distribution): 0 stocks (0.0%)
+  🔴 Phase 4 (Downtrend): 1 stocks (0.0%)
+  🔴 Breadth Quality: Weak
+
+🔴 Market Regime: RISK-OFF
+
+Interpretation:
+  🔴 Defensive environment - raise cash, tighten stops
+  → Avoid new breakouts, focus on preservation
+============================================================
+
+
+================================================================================
+🟢 TOP BUY SIGNALS (Score >= 70) - 0 Total
+================================================================================
+
+✗ NO BUY SIGNALS TODAY
+
+
+================================================================================
+🔴 TOP SELL SIGNALS (Score >= 60) - 1 Total
+================================================================================
+
+
+################################################################################
+🟡 SELL #1: HUBB | Score: 65/110
+################################################################################
+Phase: 4 | 🟡 Severity: MEDIUM
+Breakdown: $437.38
+🟡 RS: -0.145
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Just below 50 SMA (1.2%)
+  • 50 SMA declining (slope: -0.1361)
+  • Low volume breakdown: 0.7x
+  • Weak RS rollover: -0.14
+FUNDAMENTAL SNAPSHOT - HUBB
+No data available
+
+
+================================================================================
+END OF SCAN
+================================================================================
